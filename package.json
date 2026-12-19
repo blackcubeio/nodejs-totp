@@ -4,6 +4,14 @@
     "description": "Blackcube TOTP for Node.js: time-based one-time passwords of RFC 6238, with named keys and key derivation — no framework; the port of blackcube/totp",
     "author": "Philippe Gaultier <philippe@blackcube.io>",
     "license": "BSD-3-Clause",
+    "homepage": "https://github.com/blackcubeio/nodejs-totp",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/blackcubeio/nodejs-totp.git"
+    },
+    "bugs": {
+        "url": "https://github.com/blackcubeio/nodejs-totp/issues"
+    },
     "type": "module",
     "module": "./dist/index.es.js",
     "main": "./dist/index.cjs",
@@ -16,7 +24,10 @@
         }
     },
     "files": [
-        "dist"
+        "dist",
+        "docs",
+        "llm-doc",
+        "CHANGELOG.md"
     ],
     "devDependencies": {
         "@rollup/plugin-typescript": "^12.3.0",
@@ -34,6 +45,7 @@
         "build": "rollup -c",
         "prebuild": "npm run clean && tsc --emitDeclarationOnly",
         "build:watch": "rollup -cw",
+        "prepublishOnly": "npm run build",
         "test": "jest"
     }
 }
