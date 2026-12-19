@@ -1,6 +1,6 @@
 {
     "name": "@blackcube/totp",
-    "version": "1.0.0-rc1",
+    "version": "1.0.0",
     "description": "Blackcube TOTP for Node.js: time-based one-time passwords of RFC 6238, with named keys and key derivation — no framework; the port of blackcube/totp",
     "author": "Philippe Gaultier <philippe@blackcube.io>",
     "license": "BSD-3-Clause",
