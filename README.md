@@ -38,6 +38,7 @@ totp.generate('user-42');                     // a code derived for 'user-42', v
 | Package | |
 |---|---|
 | [`blackcube/totp`](https://packagist.org/packages/blackcube/totp) ([GitHub](https://github.com/blackcubeio/totp)) | the PHP original |
+| [`blackcube-totp`](https://crates.io/crates/blackcube-totp) ([GitHub](https://github.com/blackcubeio/rust-totp)) | the port for Rust |
 
 ## Tests
 
